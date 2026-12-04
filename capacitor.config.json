@@ -1,0 +1,8 @@
+{
+  "appId": "com.noorquran.mobile",
+  "appName": "نور القرآن",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
